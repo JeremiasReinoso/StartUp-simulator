@@ -1,0 +1,72 @@
+:root {
+  /* Core dark obsidian-slate surfaces */
+  --bg-canvas: #0b0f16;
+  --bg-shell: #101621;
+  --bg-panel: #151c29;
+  --bg-panel-elevated: #1b2434;
+  --bg-panel-hover: #212c3f;
+
+  /* Crisp architectural borders */
+  --border-subtle: rgba(214, 226, 245, 0.08);
+  --border-default: rgba(214, 226, 245, 0.14);
+  --border-strong: rgba(214, 226, 245, 0.24);
+
+  /* Typography colors */
+  --text-primary: #edf2f8;
+  --text-secondary: #a1b0c4;
+  --text-muted: #6f8097;
+
+  /* Executive Tycoon accents (emerald & warm amber — no purple clichés) */
+  --accent-emerald: #2ec492;
+  --accent-emerald-soft: rgba(46, 196, 146, 0.14);
+  --accent-amber: #e5a93c;
+  --accent-amber-soft: rgba(229, 169, 60, 0.14);
+  --accent-danger: #e0625c;
+  --accent-danger-soft: rgba(224, 98, 92, 0.14);
+  --accent-sky: #65a8de;
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout metrics */
+  --topbar-height: 58px;
+  --sidebar-width: 236px;
+  --context-width: 304px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
